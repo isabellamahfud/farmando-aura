@@ -1,53 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&family=Sancreek&display=swap');
+body {
+  margin: 0; 
+  font-family: 'Jacquard 24', cursive;
+}
+
 .container{
+     display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh; 
      position: relative;
+     background-color: rgb(0, 0, 0);
+
 }
 
 .card {
-text-align: center;
+text-align:justify;
+ margin-top: 150px;
+ background-color: violet;
 
 }
 
 img {
-position: absolute;
-  width: 30%;
-  z-index: 1;
-  border-radius: 15px;
+  width: 300px;
+  border-radius: 5px;
 }
 
 h1{
-    position: relative;
-z-index: 2;
 color:rgb(226, 248, 248);
+  font-size: 28px;
+  font-family: "Sancreek", serif;
+  font-weight: 400;
+  font-style: normal;
+
 }
 
 .descricao {
-    position: relative;
-z-index: 2;
 color:rgb(226, 248, 248);
+  font-size: 14px;
+    font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 h2 {
-    position: relative;
-z-index: 2;
 color:rgb(226, 248, 248);
+font-family: "Sancreek", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 ul {
-    position: relative;
- z-index: 2;
  color:rgb(226, 248, 248);
+   font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
     }
 
 .caracteristicas {
-    position: relative;
-z-index: 2;
 color:rgb(226, 248, 248);
+  font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
 }
 
 p{
-    position: relative;
-z-index: 2;
 color:rgb(226, 248, 248);
+  font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 
