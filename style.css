@@ -17,31 +17,37 @@ position: absolute;
 h1{
     position: relative;
 z-index: 2;
+color:rgb(226, 248, 248);
 }
 
 .descricao {
     position: relative;
 z-index: 2;
+color:rgb(226, 248, 248);
 }
 
 h2 {
     position: relative;
 z-index: 2;
+color:rgb(226, 248, 248);
 }
 
 ul {
     position: relative;
  z-index: 2;
+ color:rgb(226, 248, 248);
     }
 
 .caracteristicas {
     position: relative;
 z-index: 2;
+color:rgb(226, 248, 248);
 }
 
 p{
     position: relative;
 z-index: 2;
+color:rgb(226, 248, 248);
 }
 
 
