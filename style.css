@@ -1,33 +1,47 @@
+.container{
+     position: relative;
+}
+
 .card {
 text-align: center;
+
 }
 
 img {
-width: 300px;
+position: absolute;
+  width: 30%;
+  z-index: 1;
+  border-radius: 15px;
 }
 
 h1{
-
+    position: relative;
+z-index: 2;
 }
 
 .descricao {
-
+    position: relative;
+z-index: 2;
 }
 
 h2 {
-
+    position: relative;
+z-index: 2;
 }
 
 ul {
-
-}
+    position: relative;
+ z-index: 2;
+    }
 
 .caracteristicas {
-
+    position: relative;
+z-index: 2;
 }
 
 p{
-
+    position: relative;
+z-index: 2;
 }
 
 
