@@ -39,6 +39,7 @@ h1{
   font-weight: 400;
   font-style: normal;
   color:deeppink;
+  background-color:powderblue;
 
 }
 
@@ -48,6 +49,7 @@ h1{
   font-weight: 400;
   font-style: normal;
   color:rgb(121, 28, 90);
+  background-color: rgb(254, 255, 199);
 }
 
 h2 {
@@ -55,6 +57,7 @@ font-family: "Sancreek", serif;
   font-weight: 400;
   font-style: normal;
    color:deeppink;
+   background-color: powderblue;
 }
 
 ul {
@@ -62,6 +65,7 @@ ul {
   font-weight: 400;
   font-style: normal;
     color:rgb(121, 28, 90);
+    background-color: rgb(254, 255, 199);
 
     }
 
@@ -70,6 +74,7 @@ ul {
   font-weight: 400;
   font-style: normal;
     color:rgb(121, 28, 90);
+    background-color: rgb(254, 255, 199);
 
 }
 
@@ -78,6 +83,7 @@ p{
   font-weight: 400;
   font-style: normal;
     color:rgb(121, 28, 90);
+    background-color: rgb(254, 255, 199);
 }
 
 
